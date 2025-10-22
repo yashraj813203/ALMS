@@ -1,0 +1,70 @@
+# ================================================
+# ===  ALMS Backend (Spring Boot + Maven)     ===
+# ===  Author: Shadow Industries ⚙️🔥          ===
+# ================================================
+
+# ---- Maven Build ----
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties
+
+# ---- Compiled Classes ----
+*.class
+*.war
+*.ear
+*.jar
+
+# ---- Spring Boot Config / Logs ----
+application-local.properties
+application-dev.properties
+application-prod.properties
+application-test.properties
+logs/
+log/
+*.log
+
+# ---- IntelliJ IDEA ----
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ---- Eclipse / STS ----
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+bin/
+
+# ---- VS Code ----
+.vscode/
+.settings.json
+
+# ---- OS Files ----
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ---- Temporary / Backup Files ----
+*.tmp
+*.bak
+*.swp
+*.swo
+*.orig
+*~
+*.save
+
+# ---
